@@ -1,0 +1,15 @@
+{
+ "supplier_zones": "data/supplier_zones.shp",
+ "buffer_zones": "data/buffer_zones.shp",
+ "supplier_properties": {
+  "direct": "data/direct.shp",
+  "indirect_tier1": "data/indirect_tier1.shp"
+ },
+ "loss_year": "data/loss_year.tif",
+ "loss_year_offset": 100,
+ "drivers": "data/drivers.tif",
+ "soil_carbon": "data/soil_carbon.tif",
+ "deforestation": "data/deforestation.shp",
+ "deforestation_filter": "state='PA' AND year>=2008",
+ "output_folder": "results"
+}
